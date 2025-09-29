@@ -1,7 +1,7 @@
 👋 Hi, I'm Shambhavi Senthilkumar
 
 🎯 **Aspiring Data Analyst** with a strong foundation in data modeling, SQL, Power BI, Excel, and Python.  
-💼 Currently working as a Talent Acquisition Senior Associate at NTT Data (BMW, Deutsche Bank, Citi, and more).
+💼 Currently working as a Talent Acquisition Senior Associate at NTT Data.
 
 ---
 
@@ -20,6 +20,7 @@ Solved business problems related to **sales, customers, and orders** using relat
 Worked on employee and project datasets using **Pandas and NumPy**.  
 🔹 Performed data cleaning, transformations, conditional logic, and project cost analysis.  
 🔹 Delivered 10+ tasks involving CSV handling and DataFrame operations.
+
 ## 🛠️ Skills
 **Tools & Tech:** SQL, Power BI, Excel, Python, Pandas, NumPy  
 **Concepts:** Data Cleaning, Visualization, DAX, Statistics, Data Modeling  
